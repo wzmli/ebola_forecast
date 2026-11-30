@@ -29,6 +29,7 @@ plotend <- trimend + 61
 effS <- 0.008
 effS <- 0.005
 effS <- 0.01
+effS <- 0.013
 delta <- 0.5
 Npop <- 6e5
 I0 <- 1

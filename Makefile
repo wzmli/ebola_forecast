@@ -148,7 +148,7 @@ impmakerR += pt_comboplot.old
 	$(pipeR)
 
 impmakerR += pt_comboplot
-# nov_30.pt_comboplot.Rout: pt_comboplot.R IT_nov_30.priors.R ITup_nov_30.priors.R HU_nov_30.priors.R
+# nov_30.pt_comboplot.Rout: pt_comboplot.R IT_nov_30.priors.R ITup_nov_30.priors.R HU_nov_30.priors.R NKup_nov_30.priors.R
 # %.pt_comboplot.Rout: pt_comboplot.R IT_%.comboplot.rds HU_%.comboplot.rds NK_%.comboplot.rds IT_%.priors.rda
 #	$(pipeR)
 %.pt_comboplot.Rout: pt_comboplot.R IT_%.comboplot.rds ITup_%.comboplot.rds HU_%.comboplot.rds NK_%.comboplot.rds NKup_%.comboplot.rds IT_%.priors.rda
