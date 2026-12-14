@@ -11,7 +11,7 @@ loadEnvironments()
 forecastdat <- (bind_rows(rdsReadList())
 	|> mutate(region = fitregion)
 )
-print(forecastdat)
+print(tail(forecastdat))
 
 dat <- (readRDS("clean.rds")
 	|> filter(region == fitregion)

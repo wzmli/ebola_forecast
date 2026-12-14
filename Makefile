@@ -99,11 +99,11 @@ impmakerR += priors
 
 impmakerR += calibrate
 
-# IT_dec_7.calibrate.Rout: calibrate.R IT_dec_7.priors.R
-# ITup_dec_7.calibrate.Rout: calibrate.R ITup_dec_7.priors.R
-# NK_dec_7.calibrate.Rout: calibrate.R NK_dec_7.priors.R
-# NKup_dec_7.calibrate.Rout: calibrate.R NKup_dec_7.priors.R
-# HU_dec_7.calibrate.Rout: calibrate.R HU_dec_7.priors.R
+# IT_dec_14.calibrate.Rout: calibrate.R IT_dec_14.priors.R
+# ITup_dec_14.calibrate.Rout: calibrate.R ITup_dec_14.priors.R
+# NK_dec_14.calibrate.Rout: calibrate.R NK_dec_14.priors.R
+# NKup_dec_14.calibrate.Rout: calibrate.R NKup_dec_14.priors.R
+# HU_dec_14.calibrate.Rout: calibrate.R HU_dec_14.priors.R
 %.calibrate.Rout: calibrate.R prop_spec.rds flows.rda clean.rds %.priors.rda
 	$(pipeR)
 
@@ -115,11 +115,11 @@ impmakerR += pps
 
 impmakerR += pps_sims
 
-# IT_dec_7.pps_sims.Rout: pps_sims.R
-# ITup_dec_7.pps_sims.Rout: pps_sims.R
-# NK_dec_7.pps_sims.Rout: pps_sims.R
-# NKup_dec_7.pps_sims.Rout: pps_sims.R
-# HU_dec_7.pps_sims.Rout: pps_sims.R
+# IT_dec_14.pps_sims.Rout: pps_sims.R
+# ITup_dec_14.pps_sims.Rout: pps_sims.R
+# NK_dec_14.pps_sims.Rout: pps_sims.R
+# NKup_dec_14.pps_sims.Rout: pps_sims.R
+# HU_dec_14.pps_sims.Rout: pps_sims.R
 %.pps_sims.Rout: pps_sims.R %.pps.rda
 	$(pipeR)
 
@@ -132,11 +132,11 @@ impmakerR += pps_plot
 
 impmakerR += comboplot
 
-# IT_dec_7.comboplot.Rout: comboplot.R IT_sept_21.priors.R
-# ITup_dec_7.comboplot.Rout: comboplot.R IT_sept_21.priors.R
-# NK_dec_7.comboplot.Rout: comboplot.R NK_oct_12.priors.R
-# NKup_dec_7.comboplot.Rout: comboplot.R NK_oct_12.priors.R
-# HU_dec_7.comboplot.Rout: comboplot.R HU_oct_12.priors.R
+# IT_dec_14.comboplot.Rout: comboplot.R IT_sept_21.priors.R
+# ITup_dec_14.comboplot.Rout: comboplot.R IT_sept_21.priors.R
+# NK_dec_14.comboplot.Rout: comboplot.R NK_oct_12.priors.R
+# NKup_dec_14.comboplot.Rout: comboplot.R NK_oct_12.priors.R
+# HU_dec_14.comboplot.Rout: comboplot.R HU_dec_14.priors.R
 impmakerR += pt_comboplot.old
 
 # sept_9.comboplot.Rout: comboplot.R sept_9.priors.R
@@ -148,7 +148,7 @@ impmakerR += pt_comboplot.old
 	$(pipeR)
 
 impmakerR += pt_comboplot
-# dec_7.pt_comboplot.Rout: pt_comboplot.R IT_dec_7.priors.R ITup_dec_7.priors.R HU_dec_7.priors.R NKup_dec_7.priors.R
+# dec_14.pt_comboplot.Rout: pt_comboplot.R IT_dec_7.priors.R ITup_dec_7.priors.R HU_dec_7.priors.R NKup_dec_7.priors.R
 # %.pt_comboplot.Rout: pt_comboplot.R IT_%.comboplot.rds HU_%.comboplot.rds NK_%.comboplot.rds IT_%.priors.rda
 #	$(pipeR)
 %.pt_comboplot.Rout: pt_comboplot.R IT_%.comboplot.rds ITup_%.comboplot.rds HU_%.comboplot.rds NK_%.comboplot.rds NKup_%.comboplot.rds IT_%.priors.rda
@@ -164,7 +164,7 @@ impmakerR += pt_comboplot.old
 
 
 impmakerR += comboplot2
-# dec_7.comboplot2.Rout: comboplot2.R ITup_dec_7.priors.R IT_dec_7.priors.R
+# dec_14.comboplot2.Rout: comboplot2.R ITup_dec_7.priors.R IT_dec_7.priors.R
 %.comboplot2.Rout: comboplot2.R %.pt_comboplot.rds IT_%.priors.rda
 	$(pipeR)
 
