@@ -65,8 +65,8 @@ gg3 <- (ggplot(forecastdat, aes(date,med))
 	+ ylab("")
 )
 
-print(filter(forecastdat, date == as.Date("2026-12-15")))
 print(filter(forecastdat, date == as.Date("2026-12-30")))
+print(filter(forecastdat, date == as.Date("2027-01-15")))
 
 print(gg3 + xlim(c(plotstart, plotend - 30 )))
 print(gg3 + xlim(c(plotstart, plotend)))
