@@ -16,7 +16,7 @@ time_steps <- 700
 firstdate <- as.Date("2025-12-01")
 # firstdate <- as.Date("2025-11-15")
 trimstart <- as.Date("2026-06-15")
-trimend <- as.Date("2026-12-25")
+trimend <- as.Date("2026-12-27")
 
 plotstart <- as.Date("2026-05-15")
 plotend <- trimend + 61

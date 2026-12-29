@@ -16,7 +16,7 @@ prior_range <- list(
 time_steps <- 500
 firstdate <- as.Date("2026-02-01")
 trimstart <- as.Date("2026-06-17")
-trimend <- as.Date("2026-12-25")
+trimend <- as.Date("2026-12-27")
 
 plotstart <- as.Date("2026-06-01")
 plotend <- trimend + 61

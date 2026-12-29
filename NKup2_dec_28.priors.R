@@ -20,7 +20,7 @@ trimstart <- as.Date("2026-09-15")
 
 
 
-trimend <- as.Date("2026-12-25")
+trimend <- as.Date("2026-12-27")
 
 plotstart <- as.Date("2026-05-15")
 plotend <- trimend + 61
@@ -29,7 +29,7 @@ plotend <- trimend + 61
 effS <- 0.008
 effS <- 0.005
 effS <- 0.01
-effS <- 0.015
+effS <- 0.012
 delta <- 0.5
 Npop <- 1e6
 I0 <- 1

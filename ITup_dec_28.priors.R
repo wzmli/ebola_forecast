@@ -18,7 +18,7 @@ trimstart <- as.Date("2026-08-25")
 
 
 
-trimend <- as.Date("2026-12-25")
+trimend <- as.Date("2026-12-27")
 
 plotstart <- as.Date("2026-05-15")
 plotend <- trimend + 61

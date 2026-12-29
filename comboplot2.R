@@ -73,6 +73,23 @@ print(gg3 + xlim(c(plotstart, plotend)))
 print(gg3 + xlim(c(plotstart, plotend + 45)))
 print(gg3 + xlim(c(plotstart, plotend + 180)))
 
+gg4 <- (ggplot(filter(forecastdat,report_type == "Daily new cases"), aes(date,med))
+	+ geom_line(aes(color=scenario))
+	+ geom_ribbon(aes(ymin=lwr,ymax=upr,fill=scenario),alpha=0.2)
+#	+ facet_wrap(~report_type,scale="free")
+	+ scale_color_manual(values=c("#F8766D", "#00BFC4","#619CFF"))
+	+ scale_fill_manual(values=c("#F8766D", "#00BFC4","#619CFF"))
+	+ geom_line(data=filter(dat,report_type == "Daily new cases"),aes(date,MA),color="black",linewidth=0.8)
+	+ geom_point(data=filter(dat,date>= trimend, report_type == "Daily new cases"),aes(date,value),color="red",size=0.8)
+	+ geom_point(data=filter(dat,date<= trimend, report_type == "Daily new cases"),aes(date,value),color="black",size=0.8)
+	+ theme(legend.position="none")
+	+ xlim(c(plotstart, plotend + 180))
+	+ xlab("Date")
+	+ ylab("")
+)
+
+print(gg4)
+
 
 outdat <- (forecastdat
 	|> filter(report_type %in% c("Cumulative cases", "Daily new cases"))
