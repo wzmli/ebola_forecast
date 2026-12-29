@@ -99,6 +99,7 @@ impmakerR += priors
 
 impmakerR += calibrate
 
+# NKup2_dec_28.calibrate.Rout: calibrate.R NKup2_dec_28.priors.R
 # IT_dec_28.calibrate.Rout: calibrate.R IT_dec_28.priors.R
 # ITup_dec_28.calibrate.Rout: calibrate.R ITup_dec_28.priors.R
 # NK_dec_28.calibrate.Rout: calibrate.R NK_dec_28.priors.R
@@ -114,6 +115,8 @@ impmakerR += pps
 	$(pipeR)
 
 impmakerR += pps_sims
+
+# NKup2_dec_28.pps_sims.Rout: pps_sims.R
 
 # IT_dec_28.pps_sims.Rout: pps_sims.R
 # ITup_dec_28.pps_sims.Rout: pps_sims.R
@@ -131,6 +134,8 @@ impmakerR += pps_plot
 	$(pipeR)
 
 impmakerR += comboplot
+
+# NKup2_dec_28.comboplot.Rout: comboplot.R NK_oct_12.priors.R
 
 # IT_dec_28.comboplot.Rout: comboplot.R IT_sept_21.priors.R
 # ITup_dec_28.comboplot.Rout: comboplot.R IT_sept_21.priors.R
@@ -160,6 +165,11 @@ impmakerR += pt_comboplot.old
 #%.pt_comboplot.old.Rout: pt_comboplot.R IT_%.comboplot.rds HU_%.comboplot.rds NK_%.comboplot.rds IT_%.priors.rda
 #	$(pipeR)
 %.pt_comboplot.old.Rout: pt_comboplot.R IT_%.comboplot.rds ITup_%.comboplot.rds HU_%.comboplot.rds NK_%.comboplot.rds NKup_%.comboplot.rds IT_%.priors.rda
+	$(pipeR)
+
+impmakerR += NK_comboplot
+# dec_28.NK_comboplot.Rout: NK_comboplot.R NKup2_dec_28.priors.R
+%.NK_comboplot.Rout: NK_comboplot.R NK_%.comboplot.rds NKup_%.comboplot.rds NKup2_%.comboplot.rds IT_%.priors.rda
 	$(pipeR)
 
 
